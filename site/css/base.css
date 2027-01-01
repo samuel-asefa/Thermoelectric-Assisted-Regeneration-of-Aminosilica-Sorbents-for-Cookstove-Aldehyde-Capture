@@ -1,0 +1,13 @@
+@font-face { font-family: Gabarito; src: url(../fonts/gabarito.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Figtree; src: url(../fonts/figtree.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+:root { color-scheme: light; --ink: #10262b; --ink-2: #43585d; --line: #d5dfe0; --fill: #eaf1f1; --sheet: #fff; --wall: #1f6f76; --deep: #12393f; --yellow: #f5b417; --blue: #1d4fd7; --pink: #d01362; --hot: #e2540c;
+  --pad: max(5vw, 20px); --display: Gabarito, "Avenir Next", system-ui, sans-serif; --text: Figtree, "Avenir Next", system-ui, sans-serif; --ease: cubic-bezier(.2,.8,.2,1); }
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+body { margin: 0; color: var(--ink); font: 450 18px/1.55 var(--text); -webkit-font-smoothing: antialiased; background: #fff; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.04; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+p { margin: 0; text-wrap: pretty; } a { color: inherit; } button, input, select { font: inherit; color: inherit; } [hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 8px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 20px; border: 0; border-radius: 13px; background: var(--ink); color: #fff; font-weight: 650; font-size: 16.5px; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background .2s, transform .2s var(--ease); }
+.btn:hover { background: var(--wall); } .btn:active { transform: scale(.97); } .btn.big { min-height: 60px; padding: 0 30px; font-size: 19px; border-radius: 17px; } .btn.sun { background: var(--yellow); color: var(--ink); } .btn.sun:hover { background: #ffc93d; }
+.tag { position: absolute; left: 0; top: 0; z-index: 2; width: 220px; margin-left: -110px; display: grid; justify-items: center; text-align: center; font: 600 15px/1.25 var(--text); color: #fff; opacity: 0; transition: opacity .35s; pointer-events: none; text-shadow: 0 1px 3px rgb(0 25 30 / .9), 0 0 14px rgb(0 25 30 / .8); } .tag b { font: 700 27px/1.1 var(--display); font-variant-numeric: tabular-nums; } .tag.on { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }

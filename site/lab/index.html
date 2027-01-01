@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lab: Cookstove Filter</title><meta name="description" content="Change the filter's design in 3D and see how much formaldehyde it catches."><meta name="theme-color" content="#1f6f76">
+  <link rel="icon" href="../img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../css/base.css"><link rel="stylesheet" href="../css/lab.css">
+</head>
+<body>
+  <div class="stage"><canvas id="scene" aria-label="3D view of the stove and filter. Drag to turn it."></canvas><div id="tags"></div></div>
+  <main>
+    <a class="card back" href="../" aria-label="Back to the main page"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3 5 9l6 6"/></svg><span>Cookstove Filter</span></a>
+    <div class="card views" role="group" aria-label="View"><button data-view="kitchen" aria-pressed="true">Kitchen</button><button data-view="inside" aria-pressed="false">Inside</button><button data-view="parts" aria-pressed="false">Parts</button><button data-view="pellet" aria-pressed="false">Pellet</button></div>
+    <section class="card controls" aria-label="Design"><h2>Change the design</h2><div id="sliders" style="display:contents"></div><div class="row"><button class="btn" id="best">Find the best hood height</button><button class="btn ghost" id="reset">Back to my design</button></div></section>
+    <section class="card out" aria-label="Results"><div class="cut"><span id="cut">35%</span><small>less formaldehyde added to the kitchen</small></div><dl id="stats"></dl><p id="why" aria-live="polite"></p></section>
+    <section class="card day" aria-label="One day of cooking"><div class="top"><button class="btn" id="play">Pause</button><b id="clock">0 h 00 min</b><ul><li style="--c:var(--pink)">Catching half</li><li style="--c:#8f6a7c">Baking half</li><li style="--c:var(--hot)">Bake temperature</li></ul></div><canvas id="chart" role="img" aria-label="How full each half is and how hot the baking half gets over three hours of cooking"></canvas></section>
+  </main>
+  <script type="module" src="../js/lab.js"></script>
+</body>
+</html>

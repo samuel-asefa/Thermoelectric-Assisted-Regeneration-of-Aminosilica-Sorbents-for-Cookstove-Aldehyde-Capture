@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>A formaldehyde filter that runs on a cooking fire</title>
+  <meta name="description" content="A filter for wood cookstoves that powers its fan from the stove's heat and bakes itself clean. A design and simulation study by Samuel Asefa, with a 3D lab.">
+  <meta name="author" content="Samuel Asefa">
+  <meta name="theme-color" content="#1f6f76">
+  <meta property="og:title" content="This filter runs on the fire">
+  <meta property="og:description" content="Take it apart in 3D and see how it works.">
+  <meta property="og:image" content="https://samuel-asefa.github.io/Thermoelectric-Assisted-Regeneration-of-Aminosilica-Sorbents-for-Cookstove-Aldehyde-Capture/img/og.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samuel-asefa.github.io/Thermoelectric-Assisted-Regeneration-of-Aminosilica-Sorbents-for-Cookstove-Aldehyde-Capture/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://samuel-asefa.github.io/Thermoelectric-Assisted-Regeneration-of-Aminosilica-Sorbents-for-Cookstove-Aldehyde-Capture/">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/home.css">
+  <link rel="modulepreload" href="vendor/three.min.js">
+</head>
+<body>
+  <header class="nav"><a href="./">Cookstove Filter</a><nav aria-label="Main"><a href="#how">How it works</a><a href="#results">Results</a><a href="#build">Parts</a><a href="#next">What’s next</a><a href="#limits">Limits</a></nav><a class="btn" href="lab/">Open the lab</a></header>
+  <main>
+    <div class="run">
+      <div class="stage" aria-hidden="true"><canvas id="scene"></canvas><div id="veil"></div><div id="tags"></div></div>
+      <div class="panels">
+        <section class="panel hero" data-scene="hero"><div><h1>This filter runs on the fire</h1><p>It hangs over a wood stove and catches formaldehyde from the smoke. The stove’s heat powers the fan and bakes the filter clean. So far it’s a design and a simulation.</p><a class="btn big sun" href="lab/">Open the lab</a></div></section>
+        <section class="panel" data-scene="smoke" id="how"><div><h2>Wood smoke carries formaldehyde</h2><p>Burning a kilogram of wood gives off roughly half a gram of it. I drew it in pink, but you can’t see the real thing.</p><p>In a small kitchen with an open fire, my model puts the air at <b>1.5 mg/m³</b> while you cook. The WHO limit is 0.1.</p></div></section>
+        <section class="panel" data-scene="hood"><div><h2>The hood can’t hang too low</h2><p>Close to the pot it would catch more smoke, but the air there is so hot that the filter can’t hold on to anything. Too high, and the smoke spreads out past it.</p><p>The best height came out to 73 cm above the pot.</p><dl class="nums"><div><dt>of the smoke goes in</dt><dd data-v="share">52%</dd></div><div><dt>air at the filter</dt><dd data-v="tin">64 °C</dd></div></dl></div></section>
+        <section class="panel" data-scene="power"><div><h2>Heat makes the electricity</h2><p>A thick aluminum bar carries heat from the stove to four small thermoelectric modules. One side of them is hot, the other is cooled by the moving air, and that difference makes power.</p><p>It’s only enough to run the fan, so the fan is all it runs.</p><dl class="nums"><div><dt>of electricity</dt><dd data-v="P">4.5 W</dd></div><div><dt>of air every second</dt><dd data-v="Q">37 L</dd></div></dl></div></section>
+        <section class="panel" data-scene="drum"><div><h2>Half the drum catches</h2><p>The drum holds two curved cartridges full of silica pellets. Smoky air goes down the middle and out through the right half, and the pellets turn pink as they fill up.</p><p>About two thirds of the formaldehyde that reaches them stays there.</p></div></section>
+        <section class="panel" data-scene="pore"><div><h2>Inside one pellet</h2><p>Each pellet is full of tiny pores lined with short arms, and every arm ends in a nitrogen atom, in blue. Formaldehyde bonds to the nitrogen and a water molecule floats away.</p></div></section>
+        <section class="panel" data-scene="release"><div><h2>It needs real heat to let go</h2><p>In published tests, formaldehyde stayed stuck to this kind of material until about 130 °C. The stove gets the cartridge to <b data-v="bake">157 °C</b>, which should be enough to empty it.</p></div></section>
+        <section class="panel" data-scene="turn"><div><h2>Turn it once a day</h2><p>Give the blue ring half a turn and the full cartridge faces the stove. It bakes while you cook the next meal, and the clean one takes over.</p><p>The vapor goes down the copper pipe and back into the fire to burn.</p></div></section>
+        <section class="panel" data-scene="explode"><div><h2>What’s in the box</h2><p>There’s no pump, no valve and nothing to plug in. The fan is the only thing that moves while you cook.</p><p><a href="#build">See the parts and files</a></p></div></section>
+      </div>
+    </div>
+
+    <section class="s first">
+      <div><h2 class="big">My first version couldn’t clean itself</h2><p class="lead">I wanted to heat the filter with electricity from the thermoelectrics. I had simulated 1,500 designs and just assumed each one would warm up by 80 degrees. When I went back and checked the energy, the best of them managed 7.5.</p><p class="lead">Even the new design’s 4.5 watts would only warm it by about 4 degrees. Using the stove’s heat directly fixes that.</p></div>
+      <div class="therm wait" style="--t:72.2" id="therm"><div style="--h:18.3;--c:#9db3b6"><span>First version, best of 1,500</span><b>33 °C</b><i></i></div><div style="--h:16.1;--c:#9db3b6"><span>New design, on electricity</span><b>29 °C</b><i></i></div><div class="win" style="--h:87;--c:var(--hot)"><span>New design, on stove heat</span><b>157 °C</b><i></i></div><hr><em>130 °C to let go</em></div>
+    </section>
+
+    <section class="s help" id="results">
+      <div class="head"><h2>It would help, but it wouldn’t fix the air</h2><p class="lead">With my best guesses for everything, it cuts the formaldehyde a stove adds to the kitchen by about a third. The air would still be far over the WHO limit.</p></div>
+      <div class="grid"><div><strong class="fig" data-v="cut">35%</strong><p>less formaldehyde in the main case, from 1.5 down to 1.0 mg/m³.</p></div><div><svg id="hist" viewBox="0 0 760 360" role="img" aria-label="Spread of results over 2,000 random cases. Half of them cut formaldehyde by less than 15 percent."></svg><p>I don’t know most of the inputs exactly, so I ran it 2,000 times with random stoves, wood and pellets. Half the runs did worse than <b data-v="median">15%</b>, and 9 in 10 landed between 2% and 48%.</p></div></div>
+    </section>
+
+    <section class="s grip" id="grip">
+      <div><h2>One number decides most of it</h2><p>That number is how tightly the pellets hold formaldehyde when there’s only a little of it in the air. If the grip is weak, hot air pulls it right back off.</p><p>I couldn’t find anyone who measured it at levels this low. To cut formaldehyde by 20%, it has to be above about <b data-v="need">2,300 m³/mol</b>.</p><p>Move over the map to try a hood height and a grip.</p></div>
+      <div class="map"><output aria-live="off"></output><canvas id="map" role="img" aria-label="Formaldehyde cut for every hood height and grip"></canvas><div class="x"><span>Weak grip</span><span>Strong grip</span></div></div>
+    </section>
+
+    <section class="s room">
+      <h2>What if you skip the hood?</h2><p class="lead">I also tried the same box standing in the room with no hood. It never does great, but it works even if the pellets turn out to be weak, because the air is cooler.</p>
+      <div class="pair" id="pair"></div><ul class="key"><li style="--c:var(--yellow)">With the hood</li><li style="--c:#5aa9ae">Standing in the room</li></ul>
+    </section>
+
+    <section class="s build" id="build">
+      <div class="left"><h2>Build one</h2><p>Every size comes from the study. The zip has flat patterns to cut and 3D models of the parts you’d make. Prices are my own guesses for a single prototype.</p><a class="btn big" href="hardware.zip" download>Download the files</a><svg id="draw" viewBox="0 0 430 560" role="img" aria-label="Side view with dimensions"></svg></div>
+      <table><tbody id="bom"></tbody><tfoot><tr><td>Total</td><td></td><td id="total"></td></tr></tfoot></table>
+    </section>
+
+    <section class="s next" id="next">
+      <h2>Four tests before anyone cooks with it</h2><p class="lead" style="color:var(--ink)">They’re in this order because the cheap ones can rule the whole thing out.</p>
+      <ol><li><h3>Measure the grip</h3><p>Run 1 to 5 ppm of formaldehyde through a few grams of pellets at 25, 45 and 65 °C.</p><strong>Keep going if it’s above 2,300 m³/mol at 25 °C.</strong></li><li><h3>Bake it 50 times</h3><p>Fill a sample, bake it at 157 °C in air, and repeat. Air that hot can wear out the amines.</p><strong>Keep going if it still holds 60% of what it did new.</strong></li><li><h3>Get the heat out</h3><p>Clamp the bar and modules to a real stove and measure the power. It has to pull about 450 watts through the stove wall.</p><strong>Keep going if the fan gets 3 watts or more.</strong></li><li><h3>Run the whole thing</h3><p>Build it, hang it over a stove under a lab hood, and measure the air with it on and off.</p><strong>Worth a field test if it cuts formaldehyde by 20%.</strong></li></ol>
+    </section>
+
+    <section class="s limits" id="limits"><h2>What it doesn’t do</h2><dl><div><dt>Make smoke safe</dt><dd>It doesn’t remove carbon monoxide or most fine soot, and those do the most harm. A chimney or a cleaner stove is better wherever that’s possible.</dd></div><div><dt>Exist yet</dt><dd>Everything here comes from a computer model. Nothing has been built or tested on a stove.</dd></div><div><dt>Account for steam and soot</dt><dd>Steam, grease and soot will get into the pellets. The model leaves all of that out, so real results could be worse.</dd></div><div><dt>Come for free</dt><dd>It takes about 7% of the fire’s heat, so cooking would use a little more wood.</dd></div></dl></section>
+
+    <section class="s go"><h2>Try to beat my design</h2><a class="btn big sun" href="lab/">Open the lab</a></section>
+  </main>
+  <footer><span>Made by Samuel Asefa</span><a href="https://github.com/samuel-asefa/Thermoelectric-Assisted-Regeneration-of-Aminosilica-Sorbents-for-Cookstove-Aldehyde-Capture">Code and study</a></footer>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

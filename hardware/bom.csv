@@ -1,0 +1,17 @@
+part,quantity,description,files,estimated_cost_usd
+"Hood",1,"0.6 mm steel sheet, cut flat and rolled into a cone","DXF, STL",14
+"Grease mesh",1,"Knitted steel mesh you can wash","Buy",4
+"Duct",1,"150 mm stovepipe with two elbows","Buy",32
+"Fan box",1,"Folded steel sheet","STL",10
+"Fan",1,"120 mm, high pressure, rated for 70 °C air","Buy",12
+"Cooling fins",1,"Aluminum, sits in the airflow","Buy",14
+"Thermoelectric modules",4,"40 mm bismuth telluride, 127 couples","Buy",28
+"Heat bar",1,"100 × 36 mm aluminum with a curved stove clamp","STL",18
+"Drum housing",1,"Steel sheet with slots on one side","STL",24
+"Hot plate",1,"Steel, carries stove heat to the baking half","STL",8
+"Cartridges",2,"Steel mesh and end caps","DXF, STL",18
+"Sorbent pellets",2,"0.8 kg of amine silica in each cartridge","Buy or make",40
+"Divider",1,"Insulating board between the halves","STL",4
+"Turn ring",1,"Blue ring you turn by hand","STL",6
+"Return pipe",1,"Copper, takes the vapor back to the fire","Buy",5
+"Power board",1,"Boost converter and a small capacitor","Buy",12

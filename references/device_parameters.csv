@@ -1,0 +1,19 @@
+parameter,value,range_tested,units,status,source_or_reason
+Formaldehyde emission factor,450,180-1165,mg/kg wood,LITERATURE (read in a search excerpt),"Compilation table in PMC2855181: 180-710 for birch, 599-1165 for oak, pine and eucalyptus"
+Saturated capacity,1.4,0.8-1.4,mmol/g,LITERATURE (read in a search excerpt),"Nomura & Jones 2013, 10.1021/am400810s, primary amine on SBA-15"
+Release onset,130,110-150,degC,LITERATURE (read in a search excerpt),"Nomura & Jones 2014, 10.1002/chem.201304954: no desorption below 130 C. Modeled as 5% released at a 10 K/min ramp; the ramp rate is assumed"
+Desorption activation energy,76,57-76,kJ/mol,LITERATURE,Top of the range already in parameter_provenance.csv
+Binding constant at 25 C,5000,500-50000,m3/mol,ASSUMED,"No measurement found. 500 is the first study's assumption, and 5000 is the middle of the range on a log scale"
+Heat of adsorption,-60,,kJ/mol,ASSUMED,Carried over from the first study
+Uptake rate constant,0.01,0.001-0.05,1/s,ASSUMED,Carried over from the first study
+Acetaldehyde per formaldehyde,0.5,,mol/mol,ASSUMED,Same ratio as the first study
+Stove wall temperature,280,200-345,degC,ASSUMED,Inside the 95-345 C surface range in parameter_provenance.csv
+Share of fire heat in the plume,0.35,0.25-0.5,-,ASSUMED,
+Wood burned,1.5,1.0-2.5,kg/h,ASSUMED,
+Real hood vs ideal hood,0.8,0.5-1.0,-,ASSUMED,Drafts and people moving around
+Room,30 m3 at 15 air changes/h,,,ASSUMED,Small kitchen with open eaves
+Seebeck coefficient,400,360-440,uV/K per couple,DERIVED,Two legs of about 200 uV/K each
+Module resistance and conductance,3.0 ohm and 1.2 W/K,,,LITERATURE,parameter_provenance.csv
+Hot side limit,180,,degC,LITERATURE,parameter_provenance.csv
+Heat sink per pair of modules at 30 L/s,0.35,0.25-0.6,K/W,ASSUMED,
+Fan efficiency,0.30,0.2-0.4,-,ASSUMED,

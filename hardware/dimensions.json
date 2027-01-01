@@ -1,0 +1,30 @@
+{
+ "units": "mm",
+ "stoveR": 150,
+ "stoveH": 420,
+ "potTop": 560,
+ "duct": 75,
+ "wall": 20,
+ "ri": 135,
+ "ro": 145,
+ "shell": 161,
+ "X": 333,
+ "y0": 60,
+ "drumH": 300,
+ "y1": 360,
+ "rim": 1290,
+ "hoodR": 225,
+ "hoodH": 180,
+ "neck": 1510,
+ "bend": 166.5,
+ "boxY": 384,
+ "boxH": 116,
+ "boxW": 180,
+ "bar": [
+  100,
+  36
+ ],
+ "hood_flat_inner_radius": 117.2,
+ "hood_flat_outer_radius": 351.5,
+ "hood_flat_sweep_deg": 232.1
+}
